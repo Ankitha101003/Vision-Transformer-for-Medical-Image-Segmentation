@@ -1,0 +1,64 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build artifacts
+*.egg-info/
+.eggs/
+build/
+dist/
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+
+# Logs
+*.log
+*.jsonl
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs / editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# OS / temp files
+Thumbs.db
+*.swp
+
+# Project-generated data and outputs
+data/processed/
+mnt/user-data/outputs/
+outputs/
+artifacts/
+
+# Optional: keep raw data out too if it is generated or sensitive
+# data/raw/
+
+# Local model checkpoints
+checkpoints/
+models/
+*.pt
+*.pth
+*.ckpt
